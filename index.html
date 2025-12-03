@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Showcase — 3-Card Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Product Showcase</h1>
+        <p class="lead">3‑card gallery with hover effects, theme toggle, and fade‑in animations.</p>
+      </div>
+      <button class="toggle-btn" id="themeToggle" aria-label="Toggle theme">🌞</button>
+    </header>
+
+    <main class="gallery" id="gallery">
+      <article class="card">
+        <div class="media">
+          <div class="badge">New</div>
+          <img src="head.png" alt="Aurora Headphones">
+        </div>
+        <h3>Aurora Headphones</h3>
+        <div class="desc">Lightweight headphones with crisp audio.</div>
+        <div class="meta">
+          <div class="price">$129</div>
+          <button class="btn">Buy</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="media">
+          <div class="badge">Bestseller</div>
+          <img src="cam.png" alt="Nimbus Camera">
+        </div>
+        <h3>Nimbus Camera</h3>
+        <div class="desc">Compact mirrorless camera with 4K video.</div>
+        <div class="meta">
+          <div class="price">$849</div>
+          <button class="btn">Buy</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="media">
+          <div class="badge">Limited</div>
+          <img src="smart.png" alt="Flux Smartwatch">
+        </div>
+        <h3>Flux Smartwatch</h3>
+        <div class="desc">Fitness tracking and always-on display.</div>
+        <div class="meta">
+          <div class="price">$199</div>
+          <button class="btn">Buy</button>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
